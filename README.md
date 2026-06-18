@@ -92,7 +92,7 @@ const greatestStat = Object.keys(stats).reduce((a, b) =>
 
 ## 🔮 Future Improvements
 
-1. **Roll history ** - showing last 10 rolls
+1. **Roll history** - showing last 10 rolls
 2. **Multiple Rolls** - Select number of dice to roll
 3. **Rolls Average** - Showing Average
 
