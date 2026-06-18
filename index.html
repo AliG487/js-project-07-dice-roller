@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>🎲 Dice Roller</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>🎲 Dice Roller</h1>
+
+      <div id="dice" class="dice">
+        <img class="diceFace" src="img/dice-5.png" alt="dice" />
+      </div>
+
+      <button id="rollBtn">Roll Dice</button>
+
+      <div class="result" id="result"></div>
+      <div id="total-rolls">Total Rolls: 0</div>
+
+      <div class="stats">
+        <h3>Roll Statistics</h3>
+
+        <p>1 : <span id="count1">0</span></p>
+        <p>2 : <span id="count2">0</span></p>
+        <p>3 : <span id="count3">0</span></p>
+        <p>4 : <span id="count4">0</span></p>
+        <p>5 : <span id="count5">0</span></p>
+        <p>6 : <span id="count6">0</span></p>
+
+        <div class="most-frequent" id="mostFrequent">
+          Most frequent roll: None
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

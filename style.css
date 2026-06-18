@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.diceFace {
+  width: 100px;
+  margin: 20px 0;
+  transition: transform 0.3s;
+}
+
+.roll-animation {
+  transform: rotate(360deg);
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #222;
+}
+
+.stats {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.stats h3 {
+  margin-bottom: 10px;
+}
+
+.stats p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.most-frequent {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #d35400;
+}
